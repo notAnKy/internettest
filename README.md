@@ -150,4 +150,4 @@ ESLint, Prettier, and Playwright support development and verification. Dependenc
 
 ## License
 
-InternetTest's original code is [MIT licensed](LICENSE). Adapted Cloudflare logic retains its original MIT notice. See [third-party notices](THIRD_PARTY_NOTICES.md) for attribution and [full permission notices](public/third-party-notices.txt).
+© notAnKy. All rights reserved. Adapted Cloudflare logic retains its original MIT notice. See [third-party notices](THIRD_PARTY_NOTICES.md) for attribution and [full permission notices](public/third-party-notices.txt).

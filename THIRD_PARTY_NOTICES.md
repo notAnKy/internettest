@@ -1,6 +1,6 @@
 # Third-party notices
 
-InternetTest original code is MIT licensed in [LICENSE](LICENSE). Third-party code retains its own terms. Complete notices are shipped in [public/third-party-notices.txt](public/third-party-notices.txt), available at `/third-party-notices.txt`. No code from packetlosstest.com was copied; its controls informed the UI.
+InternetTest original code is © notAnKy, all rights reserved. Third-party code retains its own terms. Complete notices are shipped in [public/third-party-notices.txt](public/third-party-notices.txt), available at `/third-party-notices.txt`. No code from packetlosstest.com was copied; its controls informed the UI.
 
 | Package                                | Version | License   | Source                                                |
 | -------------------------------------- | ------- | --------- | ----------------------------------------------------- |
